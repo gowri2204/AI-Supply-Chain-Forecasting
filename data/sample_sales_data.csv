@@ -1,0 +1,361 @@
+Date,Product_ID,Product_Name,Sales,Current_Stock,Lead_Time
+2026-08-09,P001,Wireless Mouse,39,141,4
+2026-08-10,P001,Wireless Mouse,46,95,4
+2026-08-11,P001,Wireless Mouse,52,196,4
+2026-08-12,P001,Wireless Mouse,51,145,4
+2026-08-13,P001,Wireless Mouse,40,105,4
+2026-08-14,P001,Wireless Mouse,45,213,4
+2026-08-15,P001,Wireless Mouse,35,178,4
+2026-08-16,P001,Wireless Mouse,31,147,4
+2026-08-17,P001,Wireless Mouse,43,104,4
+2026-08-18,P001,Wireless Mouse,42,215,4
+2026-08-19,P001,Wireless Mouse,46,169,4
+2026-08-20,P001,Wireless Mouse,44,125,4
+2026-08-21,P001,Wireless Mouse,46,79,4
+2026-08-22,P001,Wireless Mouse,36,196,4
+2026-08-23,P001,Wireless Mouse,32,164,4
+2026-08-24,P001,Wireless Mouse,41,123,4
+2026-08-25,P001,Wireless Mouse,47,76,4
+2026-08-26,P001,Wireless Mouse,43,186,4
+2026-08-27,P001,Wireless Mouse,49,137,4
+2026-08-28,P001,Wireless Mouse,51,86,4
+2026-08-29,P001,Wireless Mouse,38,201,4
+2026-08-30,P001,Wireless Mouse,36,165,4
+2026-08-31,P001,Wireless Mouse,54,111,4
+2026-09-01,P001,Wireless Mouse,53,211,4
+2026-09-02,P001,Wireless Mouse,52,159,4
+2026-09-03,P001,Wireless Mouse,52,107,4
+2026-09-04,P001,Wireless Mouse,59,201,4
+2026-09-05,P001,Wireless Mouse,44,157,4
+2026-09-06,P001,Wireless Mouse,42,115,4
+2026-09-07,P001,Wireless Mouse,54,214,4
+2026-09-08,P001,Wireless Mouse,61,153,4
+2026-09-09,P001,Wireless Mouse,51,102,4
+2026-09-10,P001,Wireless Mouse,49,206,4
+2026-09-11,P001,Wireless Mouse,51,155,4
+2026-09-12,P001,Wireless Mouse,41,114,4
+2026-09-13,P001,Wireless Mouse,39,75,4
+2026-09-14,P001,Wireless Mouse,47,181,4
+2026-09-15,P001,Wireless Mouse,46,135,4
+2026-09-16,P001,Wireless Mouse,44,91,4
+2026-09-17,P001,Wireless Mouse,47,197,4
+2026-09-18,P001,Wireless Mouse,51,146,4
+2026-09-19,P001,Wireless Mouse,36,110,4
+2026-09-20,P001,Wireless Mouse,30,80,4
+2026-09-21,P001,Wireless Mouse,45,188,4
+2026-09-22,P001,Wireless Mouse,48,140,4
+2026-09-23,P001,Wireless Mouse,48,92,4
+2026-09-24,P001,Wireless Mouse,49,196,4
+2026-09-25,P001,Wireless Mouse,52,144,4
+2026-09-26,P001,Wireless Mouse,41,103,4
+2026-09-27,P001,Wireless Mouse,38,65,4
+2026-09-28,P001,Wireless Mouse,52,166,4
+2026-09-29,P001,Wireless Mouse,56,110,4
+2026-09-30,P001,Wireless Mouse,50,213,4
+2026-10-01,P001,Wireless Mouse,53,160,4
+2026-10-02,P001,Wireless Mouse,57,103,4
+2026-10-03,P001,Wireless Mouse,43,213,4
+2026-10-04,P001,Wireless Mouse,43,170,4
+2026-10-05,P001,Wireless Mouse,60,110,4
+2026-10-06,P001,Wireless Mouse,55,208,4
+2026-10-07,P001,Wireless Mouse,59,149,4
+2026-10-08,P001,Wireless Mouse,49,100,4
+2026-10-09,P001,Wireless Mouse,57,196,4
+2026-10-10,P001,Wireless Mouse,43,153,4
+2026-10-11,P001,Wireless Mouse,42,111,4
+2026-10-12,P001,Wireless Mouse,53,211,4
+2026-10-13,P001,Wireless Mouse,55,156,4
+2026-10-14,P001,Wireless Mouse,49,107,4
+2026-10-15,P001,Wireless Mouse,47,213,4
+2026-10-16,P001,Wireless Mouse,54,159,4
+2026-10-17,P001,Wireless Mouse,37,122,4
+2026-10-18,P001,Wireless Mouse,31,91,4
+2026-10-19,P001,Wireless Mouse,43,201,4
+2026-10-20,P001,Wireless Mouse,46,155,4
+2026-10-21,P001,Wireless Mouse,50,105,4
+2026-10-22,P001,Wireless Mouse,48,210,4
+2026-10-23,P001,Wireless Mouse,54,156,4
+2026-10-24,P001,Wireless Mouse,38,118,4
+2026-10-25,P001,Wireless Mouse,39,79,4
+2026-10-26,P001,Wireless Mouse,53,179,4
+2026-10-27,P001,Wireless Mouse,53,126,4
+2026-10-28,P001,Wireless Mouse,56,70,4
+2026-10-29,P001,Wireless Mouse,53,170,4
+2026-10-30,P001,Wireless Mouse,58,112,4
+2026-10-31,P001,Wireless Mouse,45,67,4
+2026-11-01,P001,Wireless Mouse,41,179,4
+2026-11-02,P001,Wireless Mouse,59,120,4
+2026-11-03,P001,Wireless Mouse,58,215,4
+2026-11-04,P001,Wireless Mouse,59,156,4
+2026-11-05,P001,Wireless Mouse,59,97,4
+2026-11-06,P001,Wireless Mouse,63,187,4
+2026-11-07,P001,Wireless Mouse,49,138,4
+2026-11-08,P001,Wireless Mouse,44,94,4
+2026-11-09,P001,Wireless Mouse,54,193,4
+2026-11-10,P001,Wireless Mouse,56,137,4
+2026-11-11,P001,Wireless Mouse,49,88,4
+2026-11-12,P001,Wireless Mouse,48,193,4
+2026-11-13,P001,Wireless Mouse,52,141,4
+2026-11-14,P001,Wireless Mouse,38,103,4
+2026-11-15,P001,Wireless Mouse,39,64,4
+2026-11-16,P001,Wireless Mouse,47,170,4
+2026-11-17,P001,Wireless Mouse,50,120,4
+2026-11-18,P001,Wireless Mouse,54,66,4
+2026-11-19,P001,Wireless Mouse,48,171,4
+2026-11-20,P001,Wireless Mouse,56,115,4
+2026-11-21,P001,Wireless Mouse,37,78,4
+2026-11-22,P001,Wireless Mouse,38,193,4
+2026-11-23,P001,Wireless Mouse,49,144,4
+2026-11-24,P001,Wireless Mouse,54,90,4
+2026-11-25,P001,Wireless Mouse,57,186,4
+2026-11-26,P001,Wireless Mouse,50,136,4
+2026-11-27,P001,Wireless Mouse,61,75,4
+2026-11-28,P001,Wireless Mouse,48,180,4
+2026-11-29,P001,Wireless Mouse,44,136,4
+2026-11-30,P001,Wireless Mouse,54,82,4
+2026-12-01,P001,Wireless Mouse,62,173,4
+2026-12-02,P001,Wireless Mouse,59,114,4
+2026-12-03,P001,Wireless Mouse,61,206,4
+2026-12-04,P001,Wireless Mouse,64,142,4
+2026-12-05,P001,Wireless Mouse,55,87,4
+2026-12-06,P001,Wireless Mouse,47,193,4
+2026-08-09,P002,USB-C Docking Hub,21,89,7
+2026-08-10,P002,USB-C Docking Hub,31,58,7
+2026-08-11,P002,USB-C Docking Hub,31,120,7
+2026-08-12,P002,USB-C Docking Hub,34,86,7
+2026-08-13,P002,USB-C Docking Hub,31,55,7
+2026-08-14,P002,USB-C Docking Hub,30,118,7
+2026-08-15,P002,USB-C Docking Hub,24,94,7
+2026-08-16,P002,USB-C Docking Hub,14,80,7
+2026-08-17,P002,USB-C Docking Hub,22,58,7
+2026-08-18,P002,USB-C Docking Hub,21,130,7
+2026-08-19,P002,USB-C Docking Hub,24,106,7
+2026-08-20,P002,USB-C Docking Hub,19,87,7
+2026-08-21,P002,USB-C Docking Hub,28,59,7
+2026-08-22,P002,USB-C Docking Hub,16,43,7
+2026-08-23,P002,USB-C Docking Hub,12,124,7
+2026-08-24,P002,USB-C Docking Hub,21,103,7
+2026-08-25,P002,USB-C Docking Hub,27,76,7
+2026-08-26,P002,USB-C Docking Hub,30,46,7
+2026-08-27,P002,USB-C Docking Hub,34,105,7
+2026-08-28,P002,USB-C Docking Hub,40,65,7
+2026-08-29,P002,USB-C Docking Hub,24,41,7
+2026-08-30,P002,USB-C Docking Hub,20,114,7
+2026-08-31,P002,USB-C Docking Hub,25,89,7
+2026-09-01,P002,USB-C Docking Hub,34,55,7
+2026-09-02,P002,USB-C Docking Hub,32,116,7
+2026-09-03,P002,USB-C Docking Hub,33,83,7
+2026-09-04,P002,USB-C Docking Hub,34,49,7
+2026-09-05,P002,USB-C Docking Hub,27,115,7
+2026-09-06,P002,USB-C Docking Hub,29,86,7
+2026-09-07,P002,USB-C Docking Hub,33,53,7
+2026-09-08,P002,USB-C Docking Hub,33,113,7
+2026-09-09,P002,USB-C Docking Hub,30,83,7
+2026-09-10,P002,USB-C Docking Hub,27,56,7
+2026-09-11,P002,USB-C Docking Hub,31,118,7
+2026-09-12,P002,USB-C Docking Hub,23,95,7
+2026-09-13,P002,USB-C Docking Hub,26,69,7
+2026-09-14,P002,USB-C Docking Hub,27,42,7
+2026-09-15,P002,USB-C Docking Hub,30,105,7
+2026-09-16,P002,USB-C Docking Hub,26,79,7
+2026-09-17,P002,USB-C Docking Hub,22,57,7
+2026-09-18,P002,USB-C Docking Hub,24,126,7
+2026-09-19,P002,USB-C Docking Hub,16,110,7
+2026-09-20,P002,USB-C Docking Hub,24,86,7
+2026-09-21,P002,USB-C Docking Hub,22,64,7
+2026-09-22,P002,USB-C Docking Hub,28,129,7
+2026-09-23,P002,USB-C Docking Hub,25,104,7
+2026-09-24,P002,USB-C Docking Hub,30,74,7
+2026-09-25,P002,USB-C Docking Hub,31,43,7
+2026-09-26,P002,USB-C Docking Hub,22,114,7
+2026-09-27,P002,USB-C Docking Hub,22,92,7
+2026-09-28,P002,USB-C Docking Hub,29,63,7
+2026-09-29,P002,USB-C Docking Hub,34,122,7
+2026-09-30,P002,USB-C Docking Hub,33,89,7
+2026-10-01,P002,USB-C Docking Hub,31,58,7
+2026-10-02,P002,USB-C Docking Hub,33,118,7
+2026-10-03,P002,USB-C Docking Hub,29,89,7
+2026-10-04,P002,USB-C Docking Hub,33,56,7
+2026-10-05,P002,USB-C Docking Hub,35,114,7
+2026-10-06,P002,USB-C Docking Hub,35,79,7
+2026-10-07,P002,USB-C Docking Hub,37,42,7
+2026-10-08,P002,USB-C Docking Hub,39,96,7
+2026-10-09,P002,USB-C Docking Hub,37,59,7
+2026-10-10,P002,USB-C Docking Hub,25,127,7
+2026-10-11,P002,USB-C Docking Hub,28,99,7
+2026-10-12,P002,USB-C Docking Hub,31,68,7
+2026-10-13,P002,USB-C Docking Hub,35,126,7
+2026-10-14,P002,USB-C Docking Hub,31,95,7
+2026-10-15,P002,USB-C Docking Hub,25,70,7
+2026-10-16,P002,USB-C Docking Hub,26,44,7
+2026-10-17,P002,USB-C Docking Hub,25,112,7
+2026-10-18,P002,USB-C Docking Hub,24,88,7
+2026-10-19,P002,USB-C Docking Hub,25,63,7
+2026-10-20,P002,USB-C Docking Hub,25,131,7
+2026-10-21,P002,USB-C Docking Hub,32,99,7
+2026-10-22,P002,USB-C Docking Hub,24,75,7
+2026-10-23,P002,USB-C Docking Hub,27,48,7
+2026-10-24,P002,USB-C Docking Hub,24,117,7
+2026-10-25,P002,USB-C Docking Hub,21,96,7
+2026-10-26,P002,USB-C Docking Hub,30,66,7
+2026-10-27,P002,USB-C Docking Hub,31,128,7
+2026-10-28,P002,USB-C Docking Hub,35,93,7
+2026-10-29,P002,USB-C Docking Hub,38,55,7
+2026-10-30,P002,USB-C Docking Hub,37,111,7
+2026-10-31,P002,USB-C Docking Hub,31,80,7
+2026-11-01,P002,USB-C Docking Hub,22,58,7
+2026-11-02,P002,USB-C Docking Hub,36,115,7
+2026-11-03,P002,USB-C Docking Hub,35,80,7
+2026-11-04,P002,USB-C Docking Hub,35,45,7
+2026-11-05,P002,USB-C Docking Hub,35,103,7
+2026-11-06,P002,USB-C Docking Hub,38,65,7
+2026-11-07,P002,USB-C Docking Hub,32,126,7
+2026-11-08,P002,USB-C Docking Hub,24,102,7
+2026-11-09,P002,USB-C Docking Hub,34,68,7
+2026-11-10,P002,USB-C Docking Hub,32,129,7
+2026-11-11,P002,USB-C Docking Hub,33,96,7
+2026-11-12,P002,USB-C Docking Hub,35,61,7
+2026-11-13,P002,USB-C Docking Hub,34,120,7
+2026-11-14,P002,USB-C Docking Hub,27,93,7
+2026-11-15,P002,USB-C Docking Hub,21,72,7
+2026-11-16,P002,USB-C Docking Hub,26,46,7
+2026-11-17,P002,USB-C Docking Hub,28,111,7
+2026-11-18,P002,USB-C Docking Hub,30,81,7
+2026-11-19,P002,USB-C Docking Hub,29,52,7
+2026-11-20,P002,USB-C Docking Hub,27,118,7
+2026-11-21,P002,USB-C Docking Hub,22,96,7
+2026-11-22,P002,USB-C Docking Hub,22,74,7
+2026-11-23,P002,USB-C Docking Hub,37,130,7
+2026-11-24,P002,USB-C Docking Hub,37,93,7
+2026-11-25,P002,USB-C Docking Hub,31,62,7
+2026-11-26,P002,USB-C Docking Hub,33,122,7
+2026-11-27,P002,USB-C Docking Hub,32,90,7
+2026-11-28,P002,USB-C Docking Hub,27,63,7
+2026-11-29,P002,USB-C Docking Hub,29,127,7
+2026-11-30,P002,USB-C Docking Hub,40,87,7
+2026-12-01,P002,USB-C Docking Hub,36,51,7
+2026-12-02,P002,USB-C Docking Hub,38,106,7
+2026-12-03,P002,USB-C Docking Hub,32,74,7
+2026-12-04,P002,USB-C Docking Hub,40,127,7
+2026-12-05,P002,USB-C Docking Hub,28,99,7
+2026-12-06,P002,USB-C Docking Hub,29,70,7
+2026-08-09,P003,Mechanical Keyboard,35,105,5
+2026-08-10,P003,Mechanical Keyboard,31,74,5
+2026-08-11,P003,Mechanical Keyboard,28,165,5
+2026-08-12,P003,Mechanical Keyboard,29,136,5
+2026-08-13,P003,Mechanical Keyboard,40,96,5
+2026-08-14,P003,Mechanical Keyboard,31,65,5
+2026-08-15,P003,Mechanical Keyboard,32,152,5
+2026-08-16,P003,Mechanical Keyboard,37,115,5
+2026-08-17,P003,Mechanical Keyboard,33,82,5
+2026-08-18,P003,Mechanical Keyboard,24,58,5
+2026-08-19,P003,Mechanical Keyboard,27,150,5
+2026-08-20,P003,Mechanical Keyboard,30,120,5
+2026-08-21,P003,Mechanical Keyboard,37,83,5
+2026-08-22,P003,Mechanical Keyboard,30,53,5
+2026-08-23,P003,Mechanical Keyboard,30,142,5
+2026-08-24,P003,Mechanical Keyboard,28,114,5
+2026-08-25,P003,Mechanical Keyboard,30,84,5
+2026-08-26,P003,Mechanical Keyboard,30,54,5
+2026-08-27,P003,Mechanical Keyboard,33,140,5
+2026-08-28,P003,Mechanical Keyboard,33,107,5
+2026-08-29,P003,Mechanical Keyboard,39,68,5
+2026-08-30,P003,Mechanical Keyboard,36,151,5
+2026-08-31,P003,Mechanical Keyboard,33,118,5
+2026-09-01,P003,Mechanical Keyboard,34,84,5
+2026-09-02,P003,Mechanical Keyboard,39,164,5
+2026-09-03,P003,Mechanical Keyboard,42,122,5
+2026-09-04,P003,Mechanical Keyboard,43,79,5
+2026-09-05,P003,Mechanical Keyboard,45,153,5
+2026-09-06,P003,Mechanical Keyboard,41,112,5
+2026-09-07,P003,Mechanical Keyboard,34,78,5
+2026-09-08,P003,Mechanical Keyboard,34,163,5
+2026-09-09,P003,Mechanical Keyboard,38,125,5
+2026-09-10,P003,Mechanical Keyboard,37,88,5
+2026-09-11,P003,Mechanical Keyboard,45,162,5
+2026-09-12,P003,Mechanical Keyboard,44,118,5
+2026-09-13,P003,Mechanical Keyboard,36,82,5
+2026-09-14,P003,Mechanical Keyboard,26,56,5
+2026-09-15,P003,Mechanical Keyboard,27,148,5
+2026-09-16,P003,Mechanical Keyboard,34,114,5
+2026-09-17,P003,Mechanical Keyboard,32,82,5
+2026-09-18,P003,Mechanical Keyboard,35,166,5
+2026-09-19,P003,Mechanical Keyboard,29,137,5
+2026-09-20,P003,Mechanical Keyboard,34,103,5
+2026-09-21,P003,Mechanical Keyboard,27,76,5
+2026-09-22,P003,Mechanical Keyboard,26,50,5
+2026-09-23,P003,Mechanical Keyboard,30,139,5
+2026-09-24,P003,Mechanical Keyboard,34,105,5
+2026-09-25,P003,Mechanical Keyboard,37,68,5
+2026-09-26,P003,Mechanical Keyboard,38,149,5
+2026-09-27,P003,Mechanical Keyboard,37,112,5
+2026-09-28,P003,Mechanical Keyboard,31,81,5
+2026-09-29,P003,Mechanical Keyboard,37,163,5
+2026-09-30,P003,Mechanical Keyboard,42,121,5
+2026-10-01,P003,Mechanical Keyboard,32,89,5
+2026-10-02,P003,Mechanical Keyboard,43,165,5
+2026-10-03,P003,Mechanical Keyboard,46,119,5
+2026-10-04,P003,Mechanical Keyboard,43,76,5
+2026-10-05,P003,Mechanical Keyboard,35,160,5
+2026-10-06,P003,Mechanical Keyboard,34,126,5
+2026-10-07,P003,Mechanical Keyboard,41,85,5
+2026-10-08,P003,Mechanical Keyboard,45,159,5
+2026-10-09,P003,Mechanical Keyboard,38,121,5
+2026-10-10,P003,Mechanical Keyboard,45,76,5
+2026-10-11,P003,Mechanical Keyboard,38,157,5
+2026-10-12,P003,Mechanical Keyboard,32,125,5
+2026-10-13,P003,Mechanical Keyboard,31,94,5
+2026-10-14,P003,Mechanical Keyboard,33,61,5
+2026-10-15,P003,Mechanical Keyboard,38,142,5
+2026-10-16,P003,Mechanical Keyboard,38,104,5
+2026-10-17,P003,Mechanical Keyboard,42,62,5
+2026-10-18,P003,Mechanical Keyboard,37,144,5
+2026-10-19,P003,Mechanical Keyboard,29,115,5
+2026-10-20,P003,Mechanical Keyboard,36,79,5
+2026-10-21,P003,Mechanical Keyboard,33,165,5
+2026-10-22,P003,Mechanical Keyboard,36,129,5
+2026-10-23,P003,Mechanical Keyboard,36,93,5
+2026-10-24,P003,Mechanical Keyboard,39,54,5
+2026-10-25,P003,Mechanical Keyboard,34,139,5
+2026-10-26,P003,Mechanical Keyboard,35,104,5
+2026-10-27,P003,Mechanical Keyboard,32,72,5
+2026-10-28,P003,Mechanical Keyboard,40,151,5
+2026-10-29,P003,Mechanical Keyboard,39,112,5
+2026-10-30,P003,Mechanical Keyboard,47,65,5
+2026-10-31,P003,Mechanical Keyboard,48,136,5
+2026-11-01,P003,Mechanical Keyboard,49,87,5
+2026-11-02,P003,Mechanical Keyboard,40,166,5
+2026-11-03,P003,Mechanical Keyboard,36,130,5
+2026-11-04,P003,Mechanical Keyboard,42,88,5
+2026-11-05,P003,Mechanical Keyboard,40,167,5
+2026-11-06,P003,Mechanical Keyboard,44,123,5
+2026-11-07,P003,Mechanical Keyboard,51,72,5
+2026-11-08,P003,Mechanical Keyboard,44,147,5
+2026-11-09,P003,Mechanical Keyboard,33,114,5
+2026-11-10,P003,Mechanical Keyboard,35,79,5
+2026-11-11,P003,Mechanical Keyboard,38,160,5
+2026-11-12,P003,Mechanical Keyboard,34,126,5
+2026-11-13,P003,Mechanical Keyboard,38,88,5
+2026-11-14,P003,Mechanical Keyboard,41,166,5
+2026-11-15,P003,Mechanical Keyboard,40,126,5
+2026-11-16,P003,Mechanical Keyboard,31,95,5
+2026-11-17,P003,Mechanical Keyboard,25,70,5
+2026-11-18,P003,Mechanical Keyboard,34,155,5
+2026-11-19,P003,Mechanical Keyboard,34,121,5
+2026-11-20,P003,Mechanical Keyboard,39,82,5
+2026-11-21,P003,Mechanical Keyboard,44,157,5
+2026-11-22,P003,Mechanical Keyboard,30,127,5
+2026-11-23,P003,Mechanical Keyboard,30,97,5
+2026-11-24,P003,Mechanical Keyboard,37,60,5
+2026-11-25,P003,Mechanical Keyboard,33,146,5
+2026-11-26,P003,Mechanical Keyboard,44,102,5
+2026-11-27,P003,Mechanical Keyboard,45,57,5
+2026-11-28,P003,Mechanical Keyboard,48,128,5
+2026-11-29,P003,Mechanical Keyboard,42,86,5
+2026-11-30,P003,Mechanical Keyboard,41,164,5
+2026-12-01,P003,Mechanical Keyboard,45,119,5
+2026-12-02,P003,Mechanical Keyboard,44,75,5
+2026-12-03,P003,Mechanical Keyboard,46,148,5
+2026-12-04,P003,Mechanical Keyboard,49,99,5
+2026-12-05,P003,Mechanical Keyboard,46,53,5
+2026-12-06,P003,Mechanical Keyboard,45,127,5
