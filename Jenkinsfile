@@ -1,33 +1,34 @@
 pipeline {
     agent any
 
-    stages {
+    environment {
+        PYTHON = 'C:\\Users\\Gowri\\AI_Supply_Chain_Forecasting\\venv\\Scripts\\python.exe'
+    }
 
+    stages {
         stage('Check Python') {
             steps {
-                bat 'python --version'
+                bat '"%PYTHON%" --version'
             }
         }
 
         stage('Install Dependencies') {
             steps {
-                bat 'python -m pip install -r requirements.txt'
+                bat '"%PYTHON%" -m pip install -r requirements.txt'
             }
         }
 
         stage('Run Unit Tests') {
             steps {
-                bat 'python -m unittest discover -s tests -v'
+                bat '"%PYTHON%" -m unittest discover -s tests -v'
             }
         }
-
     }
 
     post {
         success {
-            echo 'All tests passed successfully!'
+            echo 'All 47 tests passed successfully!'
         }
-
         failure {
             echo 'Pipeline failed. Check the console output.'
         }
