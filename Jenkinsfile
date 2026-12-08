@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PYTHON = 'C:\\Users\\Gowri\\AI_Supply_Chain_Forecasting\\venv\\Scripts\\python.exe'
+        PYTHON = 'C:\\Users\\Gowri\\AppData\\Local\\Programs\\Python\\Python311\\python.exe'
     }
 
     stages {
@@ -12,15 +12,22 @@ pipeline {
             }
         }
 
+        stage('Create Virtual Environment') {
+            steps {
+                bat '"%PYTHON%" -m venv .venv'
+            }
+        }
+
         stage('Install Dependencies') {
             steps {
-                bat '"%PYTHON%" -m pip install -r requirements.txt'
+                bat '.venv\\Scripts\\python.exe -m pip install --upgrade pip'
+                bat '.venv\\Scripts\\python.exe -m pip install -r requirements.txt'
             }
         }
 
         stage('Run Unit Tests') {
             steps {
-                bat '"%PYTHON%" -m unittest discover -s tests -v'
+                bat '.venv\\Scripts\\python.exe -m unittest discover -s tests -v'
             }
         }
     }
