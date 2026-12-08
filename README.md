@@ -180,3 +180,7 @@ Users can download either sample CSV directly from the UI or upload their own UT
 Detailed specification and design documents are available in `docs/`:
 - [Software Requirements Specification (SRS)](docs/SRS.md)
 - [Software Design Specification (SDS)](docs/SDS.md)
+
+Jenkins CI automatically checks GitHub for code changes every 5 minutes.
+
+Jenkins CI automatically checks GitHub for code changes every 5 minutes.
